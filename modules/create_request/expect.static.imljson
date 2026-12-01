@@ -22,7 +22,7 @@
         "type": "json",
         "label": "Context",
         "required": false,
-        "help": "JSON object of hidden-field values keyed by field key. The recipient never sees or edits them; they come back in the answers under the same key."
+        "help": "JSON object of hidden-field values keyed by field key. The form does not show them and the recipient cannot edit them, but they are not secret: they reach the recipient's browser with the form. They come back in the answers under the same key."
     },
     {
         "name": "readonly",

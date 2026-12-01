@@ -132,7 +132,7 @@ function buildRequestFields(items) {
             name: 'context',
             type: 'collection',
             label: 'Context',
-            help: 'Values for the hidden fields of the form. The recipient never sees or edits them; they come back in the answers under the same field key.',
+            help: 'Values for the hidden fields of the form. The form does not show them and the recipient cannot edit them, but they are not secret: they reach the recipient\'s browser with the form. They come back in the answers under the same field key.',
             spec: contextSpec
         })
     }
